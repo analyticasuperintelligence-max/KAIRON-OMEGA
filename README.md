@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Kairon-Omega Platform
 
-# Run and deploy your AI Studio app
+The era of closed medical research is ending. Kairon-Omega is an open tool designed to solve complex health problems together. By making this platform public, we are moving from private, slow medicine to global cooperation. Your data stays completely secure and private on your own device, while the patterns and lessons learned help heal people everywhere.
 
-This contains everything you need to run your app locally.
+## How to Use
 
-View your app in AI Studio: https://ai.studio/apps/0d1946e9-1dad-432e-a6e6-bee59f3f1541
+![How to Use](how-to-use.png)
 
-## Run Locally
+1. **Upload Health Data**: Navigate to the Data section to safely process medical data on your own computer.
+2. **Find Treatments**: Navigate to the Testing section to simulate how different treatments might work against a disease.
+3. **Global Network**: Navigate to the Community section to connect with clinics and researchers around the world.
 
-**Prerequisites:**  Node.js
+## Privacy & Security
 
+The era of closed, secretive medicine is over. You are controlling this tool safely on your own computer, contributing to a global cure without sacrificing privacy. Data stays local, connections are encrypted, and only anonymous patterns are shared.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Contact
+
+For inquiries, support, or collaboration, please contact us at:
+**[analyticasuperintelligence@gmail.com](mailto:analyticasuperintelligence@gmail.com)**
